@@ -734,14 +734,14 @@ wheels = [
 
 [[package]]
 name = "invoke-tasklib"
-version = "0.0.8"
+version = "0.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "invoke" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d5/a9/fb6fe70dfce0ec5989f1f6805976c68ffeb21e8735686fa8657d01b5afac/invoke_tasklib-0.0.8.tar.gz", hash = "sha256:3f98f6878245bf3865ab135636dc44e4362383559249f4fd7df40cda1e8dc1e1", size = 15061, upload-time = "2026-10-03T22:29:32.961Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/92/2c/9733d9f7be0919eaaccf36f782ae2279e39a656c10c953ed7bf10d8658d7/invoke_tasklib-0.1.0.tar.gz", hash = "sha256:a717578da02aa1bd89b83d3450cbb7994b56f98e14ebe410b659a81211714968", size = 161124, upload-time = "2026-11-25T08:13:56.503Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/9c/82d875cc426d18bf62fd7d3ace326e0d808aea867eed48547359c66842ea/invoke_tasklib-0.0.8-py3-none-any.whl", hash = "sha256:2a36e4c11150b73fabf2f9c930aeb66f183ce07a0b6e6de28fc9c08cdaf69d60", size = 16683, upload-time = "2026-10-03T22:29:31.787Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/6e/9047e8f1d0c45ffcb7849f39bcccc7f410f696b646f17bd2ccf2e4686c90/invoke_tasklib-0.1.0-py3-none-any.whl", hash = "sha256:53b1f79c6a684138bd6727c2a149f5e4af5d8ee72fe9e541b9038d4dd750108d", size = 88998, upload-time = "2026-11-25T08:13:55.499Z" },
 ]
 
 [[package]]
